@@ -1,0 +1,9 @@
+{
+  "volumes": [
+    "dragonfly-literature",
+    "dragonfly-literature-2"
+  ],
+  "active": "dragonfly-literature",
+  "next": "dragonfly-literature-2",
+  "limit_bytes": 1000000000
+}
